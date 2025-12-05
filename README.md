@@ -56,3 +56,21 @@ Add an “About” page to the application to describe your chosen customer’s 
 
 #### File Location: .\src\main\java\com.example.demo\controllers\MainScreenControllerr.java\
 - Line 55-58: Added @GetMapping for Main Screen navigation button
+
+### Part D:
+
+---
+
+Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
+
+#### File Location: .\src\main\java\com.example.demo\bootstrap\BootStrapData.java\
+- Line 34: Added private variable for the In House Part Repository
+- Line 36: Added In House part repo to BootStrapData constructor
+- Line 40: Mapped public variable to private variable
+- Line 46-101: Added conditional that makes sure that Part repo is empty before adding parts
+- Line 67-100: Created 5 parts and saved them within the Inhouse Part Repository
+- Line 108-132: Added conditional that makes sure that Product repo is empty before adding part
+- Line 117-130: Created 5 Products and saved them within the Product Repository
+
+#### File Location: .\src\main\java\resources\application.properties
+- Line 6: Updated Data Source Url to clear old DB data
