@@ -173,4 +173,34 @@ public class AddProductController {
         theModel.addAttribute("availparts",availParts);
         return "productForm";
     }
+
+    @GetMapping("/buyBossDrops")
+    public String buyBossDrops(@RequestParam("productID") int theId, Model theModel) {
+        //This line below initializes the ProductService bean through Spring Context
+        ProductService productService = context.getBean(ProductServiceImpl.class);
+
+        //This line creates a product object called bossDrop
+        Product bossDrop = productService.findById(theId);
+
+        //Creating variable to store the inventory
+        int inv = bossDrop.getInv();
+
+        if (inv == 0)
+        {
+            //Returns Error.html
+            return "Error";
+        }
+        else
+        {
+
+            //Reduces the inventory value by one
+            inv = inv - 1;
+            //Set new value of the inventory
+            bossDrop.setInv(inv);
+            //Save the new value for the inventory
+            productService.save(bossDrop);
+            //returns Success.html
+            return "Success";
+        }
+    }
 }

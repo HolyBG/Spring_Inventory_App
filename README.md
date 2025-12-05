@@ -5,6 +5,8 @@
 Welcome to Java Frameworks! This is an opportunity for students to implement user interfaces and learn to leverage existing frameworks, assets, and content for object-oriented programming.
 FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFER TO THE COURSE PAGE.
 
+---
+
 ## Change Log
 
 ### Part A & B
@@ -15,11 +17,14 @@ FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFE
 - Line 8: Added "Change Log" header
 - Line 10: Added Section for part A & B
 
-### Part C: 
-
 ---
 
+### Part C: 
+
+
 Customize the HTML user interface for you customer's application. The user interface should include the Shop Name, the Product Names, and the Names of the Parts.
+
+
 
 #### File Location: .\src\main\java\resources\templates\mainscreen.html\
 
@@ -29,11 +34,14 @@ Customize the HTML user interface for you customer's application. The user inter
 - Line 22: Modified h2 tag with customer's Part Name
 - Line 54: Modified h2 tag with customer's Product Name
 
-### Part D:
-
 ---
 
+### Part D:
+
+
 Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
+
+
 
 #### File Location: .\src\main\java\resources\templates\about.html\
 - Line 1-26: Created a new "About Us" from boilerplate HTML/CSS
@@ -57,9 +65,9 @@ Add an “About” page to the application to describe your chosen customer’s 
 #### File Location: .\src\main\java\com.example.demo\controllers\MainScreenControllerr.java\
 - Line 55-58: Added @GetMapping for Main Screen navigation button
 
-### Part D:
-
 ---
+
+### Part E:
 
 Add a sample inventory appropriate for your chosen store to the application. You should have five parts and five products in your sample inventory and should not overwrite existing data in the database.
 
@@ -74,3 +82,28 @@ Add a sample inventory appropriate for your chosen store to the application. You
 
 #### File Location: .\src\main\java\resources\application.properties
 - Line 6: Updated Data Source Url to clear old DB data
+
+---
+
+### Part F:
+
+Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters:
+- The “Buy Now” button must be next to the buttons that update and delete products.
+- The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts.
+- Display a message that indicates the success or failure of a purchase.
+
+#### File Location: .\src\main\java\resources\templates\mainscreen.html\
+- Line 87: Added "Buy Now" button to Boss Drop Packs table
+
+#### File Location: .\src\main\java\com.example.demo\controllers\AddProductController.java\
+- Line 177-203: Created @GetMapping controller for Buy Now Button that checks the products inventory, adjusts the value returns to relevant html page
+
+#### File Location: .\src\main\java\resources\templates\Error.html\
+- Line 14: Modified Web page title
+- Line 18: Modified h1 tag
+- Line 20: Modified button to return to homepage
+
+#### File Location: .\src\main\java\resources\templates\Success.html\
+- Line 14: Modified Web page title
+- Line 18: Modified h1 tag
+- Line 20: Modified button to return to homepage
