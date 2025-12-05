@@ -8,6 +8,23 @@ FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFE
 ## Change Log
 
 ### Part A & B
+
+---
+
 - Deleted all information past line 7
 - Line 8: Added "Change Log" header
 - Line 10: Added Section for part A & B
+
+### Part C: 
+
+---
+
+Customize the HTML user interface for you customer's application. The user interface should include the Shop Name, the Product Names, and the Names of the Parts.
+
+#### File Location: .\src\main\java\resources\templates\mainscreen.html\
+
+- Line 14: Changed webpage title to "The Loot Box"
+- Line 19: Modified h1 tag
+- Line 21: Add horizontal rule for later use
+- Line 22: Modified h2 tag with customer's Part Name
+- Line 54: Modified h2 tag with customer's Product Name
