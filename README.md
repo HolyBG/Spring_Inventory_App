@@ -28,3 +28,11 @@ Customize the HTML user interface for you customer's application. The user inter
 - Line 21: Add horizontal rule for later use
 - Line 22: Modified h2 tag with customer's Part Name
 - Line 54: Modified h2 tag with customer's Product Name
+
+### Part D:
+
+---
+
+Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
+
+#### File Location: .\src\main\java\resources\templates\about.html\
