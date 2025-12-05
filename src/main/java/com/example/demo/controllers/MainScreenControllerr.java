@@ -52,4 +52,8 @@ public class MainScreenControllerr {
         theModel.addAttribute("productkeyword",productkeyword);
         return "mainscreen";
     }
+    @GetMapping("/homepage")
+    public String homepage(){
+        return "mainscreen";
+    }
 }

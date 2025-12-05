@@ -36,3 +36,23 @@ Customize the HTML user interface for you customer's application. The user inter
 Add an “About” page to the application to describe your chosen customer’s company to web viewers and include navigation to and from the “About” page and the main screen.
 
 #### File Location: .\src\main\java\resources\templates\about.html\
+- Line 1-26: Created a new "About Us" from boilerplate HTML/CSS
+- Line 14: Changed webpage title to "About Us"
+- Line 17-24: Added div for webpage information
+- Line 18: Added h1 header for About Us page
+- Line 19: Added horizontal rule
+- Line 20: Added button that links to the Home Page
+- Line 21: Added horizontal rule
+- Line 22: Added paragraph tag that has customer's About Us description
+
+#### File Location: .\src\main\java\resources\templates\mainscreen.html\
+- Line 21: Added navigation button that links to the About Us page
+
+#### File Location: .\src\main\java\com.example.demo\controllers\AboutUsController.java\
+- Line 1-15: Created new controller class for the About Us page with boilerplate code
+- Line 7: Added @Controller mapping for Spring Boot
+- Line 8: Created AboutUsController class
+- Line 10-13: Added @GetMapping for about page navigation button
+
+#### File Location: .\src\main\java\com.example.demo\controllers\MainScreenControllerr.java\
+- Line 55-58: Added @GetMapping for Main Screen navigation button
