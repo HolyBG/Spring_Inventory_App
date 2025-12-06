@@ -107,3 +107,61 @@ Add a “Buy Now” button to your product list. Your “Buy Now” button must 
 - Line 14: Modified Web page title
 - Line 18: Modified h1 tag
 - Line 20: Modified button to return to homepage
+
+---
+
+### Part G:
+
+Modify the parts to track maximum and minimum inventory by doing the following:
+- Add additional fields to the part entity for maximum and minimum inventory.
+- Modify the sample inventory to include the maximum and minimum fields.
+- Add to the InhousePartForm and OutsourcedPartForm forms additional text inputs for the inventory so the user can set the maximum and minimum values.
+- Rename the file the persistent storage is saved to.
+- Modify the code to enforce that the inventory is between or at the minimum and maximum value.
+
+#### File Location: .\src\main\java\com.example.demo\domain\Part.java\
+- Line 33-34: Created minimum inventory variable
+- Line 35-36: Created maximum inventory variable
+- Line 98-113 Created Getters and Setters for new variables
+
+#### File Location: .\src\main\java\resources\templates\mainscreen.html\
+- Line 40-41: Added Min and Max Inventory headers to the parts table
+- Line 50-51: Adjusted the table data to display Min and Max values for each part
+
+#### File Location: .\src\main\java\com.example.demo\bootstrap\BootStrapData.java\
+- Line 69-70: Added Min and Max Inventory attribute to part
+- Line 78-79: Added Min and Max Inventory attribute to part
+- Line 88-89: Added Min and Max Inventory attribute to part
+- Line 96-97: Added Min and Max Inventory attribute to part
+- Line 105-106: Added Min and Max Inventory attribute to part
+
+#### File Location: .\src\main\java\resources\templates\OutsourcedPartForm.html\
+- Line 17: Added descriptive text to Name field
+- Line 19: Added descriptive text to Price field
+- Line 22: Added descriptive text to Current Inventory field
+- Line 25: Added descriptive text to Company Name field
+- Line 27-28: Added new field for Minimum Inventory
+- Line 30-31: Added new field for Maximum Inventory
+- Line 34-40: Added Div to catch any errors that occur on the page
+
+#### File Location: .\src\main\java\resources\templates\InhousePartForm.html\
+- Line 16: Added descriptive text to Name field
+- Line 18: Added descriptive text to Price field
+- Line 21: Added descriptive text to Current Inventory field
+- Line 24: Added descriptive text to Item ID field
+- Line 26-27: Added new field for Minimum Inventory
+- Line 29-30: Added new field for Maximum Inventory
+- Line 33-39: Added Div to catch any errors that occur on the page
+
+#### File Location: .\src\main\java\com.example.demo\validators\InventoryValidator.java\
+- Line 1-41: Created Inventory Validator class from boilerplate code
+- Line 30-39: Created IsValid method that checks if the inventory is within the bounds of the Min and Max inventory values
+
+#### File Location: .\src\main\java\com.example.demo\validators\ValidInventory.java\
+- Line 1-24: Created Valid Inventory attribute for validator
+- Line 20: Added error message for validator
+
+#### File Location: .\src\main\java\resources\application.properties:
+- Line 6: Continually updated DB version for testing
+
+---

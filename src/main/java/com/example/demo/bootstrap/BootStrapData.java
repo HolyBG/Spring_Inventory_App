@@ -66,6 +66,8 @@ public class BootStrapData implements CommandLineRunner {
 
             InhousePart coins = new InhousePart();
             coins.setName("Coin");
+            coins.setMinInv(1);
+            coins.setMaxInv(1000000000);
             coins.setInv(100000000);
             coins.setPrice(0.01);
             coins.setId(125878);
@@ -73,6 +75,8 @@ public class BootStrapData implements CommandLineRunner {
 
             InhousePart healthPot = new InhousePart();
             healthPot.setName("Health Potion");
+            healthPot.setMinInv(1);
+            healthPot.setMaxInv(100000);
             healthPot.setInv(10000);
             healthPot.setPrice(.25);
             healthPot.setId(145982);
@@ -80,6 +84,8 @@ public class BootStrapData implements CommandLineRunner {
 
             InhousePart xpBoost = new InhousePart();
             xpBoost.setName("Experience Boost");
+            xpBoost.setMinInv(1);
+            xpBoost.setMaxInv(50000);
             xpBoost.setInv(5000);
             xpBoost.setPrice(50.99);
             xpBoost.setId(112345);
@@ -87,6 +93,8 @@ public class BootStrapData implements CommandLineRunner {
 
             InhousePart armor = new InhousePart();
             armor.setName("Armor Piece");
+            armor.setMinInv(1);
+            armor.setMaxInv(50000);
             armor.setInv(125);
             armor.setPrice(250.99);
             armor.setId(154872);
@@ -94,6 +102,8 @@ public class BootStrapData implements CommandLineRunner {
 
             InhousePart weapon = new InhousePart();
             weapon.setName("Sword");
+            weapon.setMinInv(1);
+            weapon.setMaxInv(50000);
             weapon.setInv(300);
             weapon.setPrice(500.99);
             weapon.setId(154857);
