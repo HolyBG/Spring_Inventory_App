@@ -217,3 +217,12 @@ Add at least two unit tests for the maximum and minimum fields to the PartTest c
 
 #### File Location: .\src\test\java\com.example.demo\domain\PartTest.java\
 - Line 159-176: Added to unit tests
+
+---
+
+Part J:
+
+Remove the class files for any unused validators in order to clean your code.
+
+#### File Location: .\src\main\java\com.example.demo\validators\DeletePartValidator.java\
+- Deleted file
