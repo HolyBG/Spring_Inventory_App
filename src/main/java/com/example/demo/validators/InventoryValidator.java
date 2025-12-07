@@ -29,9 +29,13 @@ public class InventoryValidator implements ConstraintValidator<ValidInventory, P
     @Override
     public boolean isValid(Part part, ConstraintValidatorContext constraintValidatorContext) {
         //Create logic to make sure that inventory is between min and max value
-        if (part.getInv() > part.getMaxInv() || part.getInv() < part.getMinInv()) {
+        if (part.getInv() > part.getMaxInv()) {
             //show error message
-            constraintValidatorContext.buildConstraintViolationWithTemplate("Your inventory is out of bounds!").addConstraintViolation();
+            constraintValidatorContext.buildConstraintViolationWithTemplate("Your inventory is above the Max Inventory!").addConstraintViolation();
+            return false;
+        }
+        else if (part.getInv() < part.getMinInv()) {
+            constraintValidatorContext.buildConstraintViolationWithTemplate("Your inventory is below the Min Inventory!").addConstraintViolation();
             return false;
         }
         else {

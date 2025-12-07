@@ -89,7 +89,7 @@ Add a sample inventory appropriate for your chosen store to the application. You
 
 Add a “Buy Now” button to your product list. Your “Buy Now” button must meet each of the following parameters:
 - The “Buy Now” button must be next to the buttons that update and delete products.
-- The button should decrement the inventory of that product by one. It should not affect the inventory of any of the associated parts.
+- The button should decrement the inventory of that product by one. It should not affect the inventory of the associated parts.
 - Display a message that indicates the success or failure of a purchase.
 
 #### File Location: .\src\main\java\resources\templates\mainscreen.html\
@@ -166,9 +166,48 @@ Modify the parts to track maximum and minimum inventory by doing the following:
 
 ---
 
-### Part G:
+### Part H:
 
 Add validation for between or at the maximum and minimum fields. The validation must include the following:
 - Display error messages for low inventory when adding and updating parts if the inventory is less than the minimum number of parts.
 - Display error messages for low inventory when adding and updating products lowers the part inventory below the minimum.
 - Display error messages when adding and updating parts if the inventory is greater than the maximum.
+
+#### File Location: .\src\main\java\resources\templates\ProductForm.html\
+- Line 17: Added Descriptive Text to Name field
+- Line 19: Added Descriptive Text to Price field
+- Line 22: Added Descriptive Text to Current Inventory field
+
+#### File Location: .\src\main\java\com.example.demo\validators\InventoryValidator.java\
+- Line 32-40: Adjusted validation criteria and made separate error messages for each bound
+
+#### File Location: .\src\main\java\com.example.demo\validators\MinimumValidator.java\
+- Line 1-31: Created a new validator that checks if the part inventory is above the minimum bound
+
+#### File Location: .\src\main\java\com.example.demo\validators\MaximumValidator.java\
+- Line 1-31: Created a new validator that checks if the part inventory is above the maximum bound
+
+#### File Location: .\src\main\java\com.example.demo\validators\ValidMinimum.java\
+- Line 1-24: Created new class to display validator message
+
+#### File Location: .\src\main\java\com.example.demo\validators\ValidMaximum.java\
+- Line 1-24: Created new class to display validator message
+
+#### File Location: .\src\main\java\com.example.demo\domain\Part.java\
+- Line 5-6: Imported new validators
+- Line 26-27: Set Min and Max validators
+
+#### File Location: .\src\main\java\resources\templates\InhousePartForm.html\
+- Line 35: Modified tag to display error message on POST
+
+#### File Location: .\src\main\java\resources\templates\OutsourcedPartForm.html\
+- Line 36: Modified tag to display error message on POST
+
+#### File Location: .\src\main\java\com.example.demo\validators\ValidEnufParts.java\
+- Line 20: Corrected Spelling error
+
+#### File Location: .\src\main\java\com.example.demo\validators\EnufPartsValidator.java\
+- Line 36-41: Added logic to display error if condition is met
+
+---
+
