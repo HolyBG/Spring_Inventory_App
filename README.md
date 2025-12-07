@@ -211,3 +211,9 @@ Add validation for between or at the maximum and minimum fields. The validation 
 
 ---
 
+Part I:
+
+Add at least two unit tests for the maximum and minimum fields to the PartTest class in the test package.
+
+#### File Location: .\src\test\java\com.example.demo\domain\PartTest.java\
+- Line 159-176: Added to unit tests
