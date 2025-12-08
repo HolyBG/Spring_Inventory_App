@@ -226,3 +226,11 @@ Remove the class files for any unused validators in order to clean your code.
 
 #### File Location: .\src\main\java\com.example.demo\validators\DeletePartValidator.java\
 - Deleted file
+
+Post-Submission Errors:
+
+#### File Location: .\src\main\java\resources\templates\about.html\
+- Line 20: Modified link tag to point back to the "mainscreen" instead of "homepage"
+
+#### File Location: .\src\main\java\resources\application.properties
+- Line 6: Updated Data Source Url to clear old DB data
