@@ -1,9 +1,8 @@
-<strong>** DO NOT DISTRIBUTE OR PUBLICLY POST SOLUTIONS TO THESE LABS. MAKE ALL FORKS OF THIS REPOSITORY WITH SOLUTION CODE PRIVATE. PLEASE REFER TO THE STUDENT CODE OF CONDUCT AND ETHICAL EXPECTATIONS FOR COLLEGE OF INFORMATION TECHNOLOGY STUDENTS FOR SPECIFICS. ** </strong>
-
-# WESTERN GOVERNORS UNIVERSITY 
-## D287 – JAVA FRAMEWORKS
-Welcome to Java Frameworks! This is an opportunity for students to implement user interfaces and learn to leverage existing frameworks, assets, and content for object-oriented programming.
-FOR SPECIFIC TASK INSTRUCTIONS AND REQUIREMENTS FOR THIS ASSESSMENT, PLEASE REFER TO THE COURSE PAGE.
+# Spring Inventory Application
+Welcome to my foray into the Spring Framework. This project uses Spring 2.6.6, Java 25, & Maven to present a simple storefront.
+I was focusing on my backend skills through creating new items for the store's database, making validation rules for inputs,
+and creating controllers for navigation. To start the application .\src\main\java\com.example.demo\DemoApplication and run the application.
+Navigate to localhost:8080 on your browser to access the web server.
 
 ---
 
